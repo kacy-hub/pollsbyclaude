@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="polls" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="publc main polls" />
+    <module name="polls-app" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
